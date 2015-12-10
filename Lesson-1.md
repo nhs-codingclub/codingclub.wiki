@@ -91,7 +91,7 @@ Use the <code>==</code> operator to ask "are these equal." This is different fro
 a == 6
 b == 6</pre>
 You can use less than, greater than, less than or equal to, and greater than or equal to signs:
-<pre>a < 4
+<pre>a &lt; 4
 a &gt; 4
 a &gt;= 4
 a &lt;= 4</pre>
