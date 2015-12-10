@@ -63,6 +63,8 @@ Variables are useful because they allow you to use a value more than once withou
 
 ###Using strings:
 
+Strings are text.
+
 <pre>myString = "hello world"
 myString
 myString[0]
