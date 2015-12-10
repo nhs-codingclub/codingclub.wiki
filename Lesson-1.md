@@ -80,36 +80,42 @@ with
 
 ###Booleans (true or false):
 
+Boolean values are either true or false.
+
 <pre>a = 5
 b = 6</pre>
 Use the <code>==</code> operator to ask "are these equal." This is different from <code>=</code> which means "make the variable on the left equal to the thing on the right."
 <pre>a == 5
-a == 6</pre>
-You can use less than, greater than, less than or equal to, etc.
-a < 4
+a == 6
+b == 6</pre>
+You can use less than, greater than, less than or equal to, and greater than or equal to signs:
+<pre>a < 4
 a > 4
 a >= 4
-a <= 4
-True or True
+a <= 4</pre>
+You can use <code>and</code>, <code>or</code>, and <code>not</code> with boolean values:
+<pre>a == 5 or a == 6
+a == 6 or a == 7
+a < 6 or a > 8
+a == 5 and b == 6
+a == 5 and b == 4
+a > 3 and a < 10
+not a == 6
+not (a == 5 and b == 6)</pre>
+
+Since one of the pieces like <code>a == 5</code> in the examples above evaluates as <code>True</code> or <code>False</code>, we could replace it with <code>True</code> or <code>False</code>:
+<pre>True or True
 True or False
 False or False
-a == 5 or a == 6
-a == 6 or a == 7
 True and True
 True and False
 False and False
-a == 5 and b == 6
-a == 5 and b == 4
 not True
-not False
-not a == 6
-not (a == 5 and b == 6)
-a is 5
-a is 5 and b is 6
+not False</pre>
+This isn't useful for much except testing out <code>and</code>, <code>or</code>, and <code>not</code>.
 
-questions?
+###Lists:
 
-lists:
 myList = [5,4,3]
 myList
 myList[0]
@@ -121,17 +127,19 @@ myList
 myList.append(19)
 myList
 
-tuples are like lists, but you cant add or modify items:
-<examples>
+###Dictionaries:
 
-dictionaries:
+Dictionaries are used to associate things with other things. Think of a real-life dictionary as an example: words are each associated with a definition.
 
-<examples>
-
-questions?
-
-File > New file
-
-x = 0
-while x < 10:
-    print(x)
+In this example, a Python dictionary is used to store information about a person:
+<pre>somePerson = {"name": "Fred", "age": 27}
+somePerson
+You can look up each piece of information:
+somePerson["name"]
+somePerson["age"]
+You can change the information:
+somePerson["age"] += 1
+somePerson
+You can add information:
+somePerson["favorite foods"] = "pizza"
+somePerson</pre>
