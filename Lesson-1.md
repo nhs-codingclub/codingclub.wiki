@@ -58,7 +58,7 @@ Wherever you use a variable, you can substitute in instead. For example, instead
 <pre>a = 5 * 8
 b = a / 9</pre>
 You could do 
-<pre>b = (5 * 8) / 9
+<pre>b = (5 * 8) / 9</pre>
 Variables are useful because they allow you to use a value more than once without recalculating it. Variables also make the code easier to understand if their names are descriptive.
 
 ###Using strings:
