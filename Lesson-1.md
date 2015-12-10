@@ -118,7 +118,7 @@ This isn't useful for much except testing out <code>and</code>, <code>or</code>,
 
 ###Lists:
 
-myList = [5,4,3]
+<pre>myList = [5,4,3]
 myList
 myList[0]
 myList[1]
@@ -127,7 +127,7 @@ myList[3]
 myList[0] = 10
 myList
 myList.append(19)
-myList
+myList</pre>
 
 ###Dictionaries:
 
@@ -135,13 +135,13 @@ Dictionaries are used to associate things with other things. Think of a real-lif
 
 In this example, a Python dictionary is used to store information about a person:
 <pre>somePerson = {"name": "Fred", "age": 27}
-somePerson
+somePerson</pre>
 You can look up each piece of information:
-somePerson["name"]
-somePerson["age"]
+<pre>somePerson["name"]
+somePerson["age"]</pre>
 You can change the information:
-somePerson["age"] += 1
-somePerson
+<pre>somePerson["age"] += 1
+somePerson</pre>
 You can add information:
-somePerson["favorite foods"] = "pizza"
+<pre>somePerson["favorite foods"] = "pizza"
 somePerson</pre>
