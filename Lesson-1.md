@@ -90,16 +90,16 @@ a == 6
 b == 6</pre>
 You can use less than, greater than, less than or equal to, and greater than or equal to signs:
 <pre>a < 4
-a > 4
-a >= 4
-a <= 4</pre>
+a &gt; 4
+a &gt;= 4
+a &lt;= 4</pre>
 You can use <code>and</code>, <code>or</code>, and <code>not</code> with boolean values:
 <pre>a == 5 or a == 6
 a == 6 or a == 7
-a < 6 or a > 8
+a &lt; 6 or a &gt; 8
 a == 5 and b == 6
 a == 5 and b == 4
-a > 3 and a < 10
+a &gt; 3 and a &lt; 10
 not a == 6
 not (a == 5 and b == 6)</pre>
 
