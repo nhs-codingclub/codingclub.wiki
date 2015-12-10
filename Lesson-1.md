@@ -105,7 +105,7 @@ a &gt; 3 and a &lt; 10
 not a == 6
 not (a == 5 and b == 6)</pre>
 
-Since the pieces like <code>a == 5</code> in the examples above evaluate to either <code>True</code> or <code>False</code>, we could replace them with <code>True</code> and <code>False</code>:
+Since the pieces like <code>a == 5</code> in the examples above evaluate to either <code>True</code> or <code>False</code>, we could replace them with just plain <code>True</code> or <code>False</code>:
 <pre>True or True
 True or False
 False or False
