@@ -131,7 +131,7 @@ myList</pre>
 
 ###Dictionaries:
 
-Dictionaries are used to associate things with other things. Think of a real-life dictionary as an example: words are each associated with a definition.
+Dictionaries are used to associate things with other things. Think of a real-life dictionary for example: each word is associated with a definition.
 
 In this example, a Python dictionary is used to store information about a person:
 <pre>somePerson = {"name": "Fred", "age": 27}
