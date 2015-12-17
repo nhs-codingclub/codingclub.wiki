@@ -1,10 +1,10 @@
 ###Using Python as a calculator:
 
-<pre>&gt;&gt;&gt;4 + 7
-&gt;&gt;&gt;4 - 7
-&gt;&gt;&gt;4 / 7
-&gt;&gt;&gt;4 * 7
-&gt;&gt;&gt;4 ** 7</pre>
+<pre>&gt;&gt;&gt; 4 + 7
+&gt;&gt;&gt; 4 - 7
+&gt;&gt;&gt; 4 / 7
+&gt;&gt;&gt; 4 * 7
+&gt;&gt;&gt; 4 ** 7</pre>
 
 You can get more math functions:
 <pre>from math import *
