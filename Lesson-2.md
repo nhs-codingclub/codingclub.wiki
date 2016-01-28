@@ -1,22 +1,31 @@
 Download graphics.py from [here](http://mcsp.wartburg.edu/zelle/python/graphics.py). Find the folder where python is installed on your computer and put the graphics.py file in the `Lib` folder.
 
+This file gives pythin the ability to draw graphics on the screen. Let's test it out from IDLE. First create a window and make the variable `win` refer to the window:
+
 <pre>&gt;&gt;&gt; from graphics import *
 &gt;&gt;&gt; win = GraphWin('Title',600,600)</pre>
 
-Here you're creating a window making the variable `win` refer to the window
+Next let's create a point and make the variable `myPoint` refer to the point. The numbers are the coordinates of the point (from the top left corner of the window).
 
 <pre>&gt;&gt;&gt; myPoint = Point(100,100)</pre>
 
-Here you're creating a point making the variable `myPoint` refer to the point. The numbers are the coordinates of the point.
+Now draw the point in the window:
 
 <pre>&gt;&gt;&gt; myPoint.draw(win)</pre>
 
-The `.draw()` used above is called a "method," meaning it's a thing the point can do. it's similar to a function.
+The `.draw()` used here is called a "method," meaning it's a thing the point can do. it's similar to a function.
+
+You can also create a point and draw it all in one line of code:
 
 <pre>&gt;&gt;&gt; Point(50,50).draw(win)</pre>
 
-This is an example of how you can do things with fewer lines of code. Since `myPoint` is equal to `Point(100,100)`, you can substitute in `Point(100,100)` in place of `myPoint`. This is just like how you can replace a variable with it's value in math.
+Since `myPoint` is equal to `Point(100,100)`, you can substitute in `Point(100,100)` in place of `myPoint`. This is just like how in math you can replace any variable with it's value.
 
-<pre>&gt;&gt;&gt; Circle(Point(100,100),50).draw(win)
-&gt;&gt;&gt; while(True):
+You can try drawing a circle:
+
+<pre>&gt;&gt;&gt; Circle(Point(100,100),50).draw(win)</pre>
+
+The following code will draw circles whenever you click on the window:
+
+<pre>&gt;&gt;&gt; while(True):
 	Circle(win.getMouse(),50).draw(win)</pre>
