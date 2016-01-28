@@ -1,6 +1,6 @@
 Download graphics.py from [here](http://mcsp.wartburg.edu/zelle/python/graphics.py). Find the folder where python is installed on your computer and put the graphics.py file in the `Lib` folder.
 
-This file gives pythin the ability to draw graphics on the screen. Let's test it out from IDLE. First create a window and make the variable `win` refer to the window:
+This file gives python the ability to draw graphics on the screen. Let's test it out from IDLE. First create a window and make the variable `win` refer to the window:
 
 <pre>&gt;&gt;&gt; from graphics import *
 &gt;&gt;&gt; win = GraphWin('Title',600,600)</pre>
