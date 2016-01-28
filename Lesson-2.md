@@ -28,4 +28,4 @@ You can try drawing a circle:
 The following code will draw circles whenever you click on the window:
 
 <pre>&gt;&gt;&gt; while(True):
-	Circle(win.getMouse(),50).draw(win)</pre>
+            Circle(win.getMouse(),50).draw(win)</pre>
