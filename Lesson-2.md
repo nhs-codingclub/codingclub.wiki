@@ -37,3 +37,5 @@ The following code will draw circles whenever you click on the window:
 
 <pre>&gt;&gt;&gt; while(True):
         Circle(win.getMouse(),50).draw(win)</pre>
+
+There are more things you can do with graphics.py. [here's](http://mcsp.wartburg.edu/zelle/python/graphics/graphics/index.html) a list of things you can do and [here's](http://anh.cs.luc.edu/python/hands-on/3.1/handsonHtml/graphics.html) a great tutorial.
