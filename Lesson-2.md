@@ -19,7 +19,7 @@ You can also create a point and draw it all in one line of code:
 
 <pre>&gt;&gt;&gt; Point(50,50).draw(win)</pre>
 
-Since `myPoint` is equal to `Point(100,100)`, you can substitute in `Point(100,100)` in place of `myPoint`. This is just like how in math you can replace any variable with it's value.
+Since `myPoint` is equal to `Point(100,100)`, you can substitute in `Point(100,100)` in place of `myPoint`. This is just like how you can replace any variable with it's value in math.
 
 You can try drawing a circle:
 
