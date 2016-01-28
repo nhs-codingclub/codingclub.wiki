@@ -31,7 +31,7 @@ We could also draw a circle like this:
 &gt;&gt;&gt; myCircle = Circle(myPoint,50)
 &gt;&gt;&gt; myCircle.draw(win)</pre>
 
-This does the exact same thing as the one line statement. It's just split up into 3 steps.
+This does the exact same thing. It's just split up into 3 steps.
 
 The following code will draw circles whenever you click on the window:
 
