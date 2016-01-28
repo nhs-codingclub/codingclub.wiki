@@ -1,3 +1,5 @@
+Download graphics.py from mcsp.wartburg.edu/zelle/python/graphics.py. Find the folder where python is installed on your computer and put the graphics.py file in the `Lib` folder.
+
 <pre>&gt;&gt;&gt; from graphics import *
 &gt;&gt;&gt; win = GraphWin('Title',600,600)</pre>
 
